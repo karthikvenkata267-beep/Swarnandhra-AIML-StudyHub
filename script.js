@@ -36,13 +36,16 @@ async function loadMaterials() {
         const item = document.createElement("div");
         const link = document.createElement("a");
 
-        item.className = "material-card";
-        link.textContent = "Download PDF";
-        link.href = client.storage
-            .from("study-materials")
-            .getPublicUrl(material.file_path).data.publicUrl;
-        link.target = "_blank";
-        link.rel = "noopener";
+      link.textContent = "Download PDF";
+
+const { data: urlData } = client.storage
+    .from("study-materials")
+    .getPublicUrl(material.file_path);
+
+link.href = urlData.publicUrl;
+link.setAttribute("download", material.title + ".pdf");
+link.target = "_blank";
+link.rel = "noopener";
 
         const heading = document.createElement("h3");
         heading.textContent = material.title;
