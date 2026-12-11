@@ -1,0 +1,166 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f4f7fc;
+    color: #172554;
+}
+
+header {
+    background: #071a36;
+    color: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+.hero {
+    min-height: 480px;
+    background: linear-gradient(135deg, #071a36, #075985);
+    color: white;
+    text-align: center;
+    padding: 110px 20px;
+}
+
+.tag {
+    color: #7dd3fc;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.hero h1 {
+    font-size: clamp(32px, 6vw, 58px);
+    margin: 25px 0 10px;
+}
+
+.hero h2 {
+    font-size: 30px;
+    color: #38bdf8;
+}
+
+.hero p {
+    margin: 20px 0;
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    background: #38bdf8;
+    color: #071a36;
+    padding: 14px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.btn:hover {
+    background: white;
+}
+
+.section {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 35px 25px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000010;
+}
+
+.section h2 {
+    margin-bottom: 18px;
+    color: #075985;
+}
+
+.section p {
+    line-height: 1.8;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    border: 1px solid #cbd5e1;
+    border-radius: 7px;
+    font-size: 16px;
+}
+
+button {
+    padding: 13px 24px;
+    background: #075985;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #0c4a6e;
+}
+
+#materialsList {
+    margin-top: 20px;
+}
+
+footer {
+    background: #071a36;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 40px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 75px 15px;
+    }
+
+    .section {
+        margin: 20px 12px;
+        padding: 25px 18px;
+    }
+}
